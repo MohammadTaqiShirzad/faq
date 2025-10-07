@@ -1,0 +1,124 @@
+:root {
+    --primary-color: hsl(256, 26%, 20%);
+    --secondary-color: hsl(292, 16%, 49%);
+    --tertiary-color: hsl(292, 42%, 14%);
+    --quaternary-color: #f9eeff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Work Sans";
+}
+
+section {
+    max-width: 1440px;
+    min-height: 100vh;
+    margin: auto;
+}
+
+.section1 {
+    width: 100%;
+    height: 300px;
+    background: url('../assets/images/background-pattern-desktop.svg') no-repeat center;
+
+}
+
+.container {
+    min-height: 500px;
+    background: #f9eeff;
+    /* position: relative; */
+
+}
+
+.parent {
+    width: 40%;
+    background-color: white;
+    margin: auto;
+    padding: 20px 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0px 0px 30px 1px var(--secondary-color) ;
+    transform: translateY(-120px);
+
+}
+
+.parent h1 {
+    display: flex;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+h1 img {
+    width: 30px;
+    margin-right: 20px;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 5px 0px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.box_border {
+    border: none;
+}
+
+.box_info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+}
+
+.p1,
+.p2,
+.p3,
+.p4 {
+    display: none;
+}
+
+p.open {
+    display: block;
+    padding: 10px 0px;
+    font-weight: 500;
+    color: var(--secondary-color);
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+
+@media (max-width: 375px) {
+    .container {
+        min-height: 600px;
+        margin: auto;
+    }
+
+    .parent {
+        width: 90%;
+        margin: auto;
+        padding: 10px 20px;
+        transform: translateY(-80px);
+
+    }
+    .parent h1{
+        font-weight: 700;
+    }
+   h1 img {
+       width: 20px;
+       margin-right: 15px;
+   }
+}
